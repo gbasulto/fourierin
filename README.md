@@ -85,8 +85,8 @@ For dimension $d = 1$ or $2$, the package approximates
 $$I(\boldsymbol{w}) =
 \left[\frac{|s|}{(2\pi)^{1-r}}\right]^{d/2}
 \int_{[\boldsymbol{a},\boldsymbol{b}]}
-f(\boldsymbol{t})\,
-e^{i s\boldsymbol{w}^{\mathsf{T}}\boldsymbol{t}}\,
+f(\boldsymbol{t})\thinspace{}
+e^{i s\boldsymbol{w}^{\mathsf{T}}\boldsymbol{t}}\thinspace{}
 \mathrm{d}\boldsymbol{t},$$
 
 where `lower_int` and `upper_int` specify the integration bounds,
