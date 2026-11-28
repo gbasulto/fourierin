@@ -1,3 +1,31 @@
-Version: 0.2.5
-Date: 2023-12-08 19:18:38 UTC
-SHA: a311592c69f70b3ed171f3f6e5674f8a639affc6
+Version: 1.0.0
+Date: 2026-06-27 18:54:15 UTC
+SHA: fatal: detected dubious ownership in repository at 'C:/Users/basulto/Box/r_packages/fourierin'
+
+Version: 1.0.0
+Date: 2026-06-27 18:54:15 UTC
+SHA: 'C:/Users/basulto/Box/r_packages/fourierin' is owned by:
+
+Version: 1.0.0
+Date: 2026-06-27 18:54:15 UTC
+SHA: /Everyone (S-1-1-0)
+
+Version: 1.0.0
+Date: 2026-06-27 18:54:15 UTC
+SHA: but the current user is:
+
+Version: 1.0.0
+Date: 2026-06-27 18:54:15 UTC
+SHA: IASTATE/basulto (S-1-5-21-1659004503-1450960922-1606980848-348031)
+
+Version: 1.0.0
+Date: 2026-06-27 18:54:15 UTC
+SHA: To add an exception for this directory, call:
+
+Version: 1.0.0
+Date: 2026-06-27 18:54:15 UTC
+SHA:
+
+Version: 1.0.0
+Date: 2026-06-27 18:54:15 UTC
+SHA: git config --global --add safe.directory C:/Users/basulto/Box/r_packages/fourierin
