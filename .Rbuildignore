@@ -3,7 +3,6 @@
 ^\.Rproj\.user$
 ^README.Rmd$
 ^README.html$
-.png
 ^cran-comments\.md$
 .travis.yml
 ^appveyor\.yml$
