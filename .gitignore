@@ -12,3 +12,4 @@ src/*.dll
 revdep/library/
 revdep/checks/
 revdep/data.sqlite
+/docs/

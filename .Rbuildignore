@@ -11,3 +11,7 @@
 ^codecov\.yml$
 ^CRAN-SUBMISSION$
 ^revdep$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
+^\.github$

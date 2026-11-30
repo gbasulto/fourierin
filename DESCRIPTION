@@ -32,9 +32,11 @@ Suggests:
     testthat (>= 3.1.0),
     covr,
     spelling
-URL: https://github.com/gbasulto/fourierin
+URL: https://gbasulto.github.io/fourierin/,
+    https://github.com/gbasulto/fourierin
 BugReports: https://github.com/gbasulto/fourierin/issues
 VignetteBuilder: knitr, rmarkdown
 Encoding: UTF-8
 Language: en-US
 Config/roxygen2/version: 8.0.0
+Config/Needs/website: pkgdown

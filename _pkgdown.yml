@@ -1,0 +1,34 @@
+url: https://gbasulto.github.io/fourierin/
+
+template:
+  bootstrap: 5
+  bootswatch: flatly
+  math-rendering: katex
+  bslib:
+    link-color: '#006b60'
+
+home:
+  title: Fourier integrals in R
+  description: >-
+    Compute numerical Fourier integrals of functions of one or two variables,
+    with FFT acceleration on regular grids.
+
+navbar:
+  structure:
+    left: [articles, reference, news]
+    right: [search, github]
+  components:
+    articles:
+      text: Get started
+      href: articles/fourierin_details.html
+
+reference:
+  - title: Fourier integrals
+    desc: Compute one- or two-dimensional Fourier integrals with a common interface.
+    contents:
+      - fourierin
+  - title: Dimension-specific functions
+    desc: Call the univariate or bivariate implementation directly.
+    contents:
+      - fourierin_1d
+      - fourierin_2d

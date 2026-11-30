@@ -231,6 +231,9 @@ the resolution.
 
 ## Documentation and support
 
+Browse the [package website](https://gbasulto.github.io/fourierin/) for
+guides, function documentation, and release notes.
+
 See the
 [vignette](https://cran.r-project.org/web/packages/fourierin/vignettes/fourierin_details.html)
 for more examples and the [reference
@@ -251,6 +254,23 @@ welcome. To update this README, edit `README.Rmd` and run
 `rmarkdown::render("README.Rmd")` to regenerate `README.md` and its
 figure.
 
+### Website development
+
+Build the [pkgdown](https://pkgdown.r-lib.org/) website from the package
+root:
+
+``` r
+install.packages(c("pkgdown", "remotes"))
+remotes::install_deps(dependencies = TRUE)
+pkgdown::build_site()
+```
+
+The site is written to `docs/`, which is excluded from version control.
+The `pkgdown` GitHub Actions workflow builds pull requests and publishes
+pushes to `master`. To enable publishing, select **GitHub Actions**
+under **Settings \> Pages \> Build and deployment \> Source** in the
+GitHub repository.
+
 ## Method and license
 
 The FFT method follows G. W. Inverarity (2002), [“Fast Computation of
@@ -259,4 +279,5 @@ Integrals”](https://doi.org/10.1137/S106482750138647X), *SIAM Journal on
 Scientific Computing*, 24(2), 645–651. The numerical routines are
 implemented in C++ using Rcpp and RcppArmadillo.
 
-fourierin is released under the [MIT license](LICENSE).
+fourierin is released under the [MIT
+license](https://opensource.org/license/mit/).

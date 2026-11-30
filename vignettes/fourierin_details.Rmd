@@ -1,10 +1,10 @@
 ---
-title: "'fourierin' package"
+title: "Fourier integrals in practice"
 author: "Guillermo Basulto-Elias"
 date: "`r Sys.Date()`"
 output: rmarkdown::html_vignette
 vignette: >
-  %\VignetteIndexEntry{'fourierin' package}
+  %\VignetteIndexEntry{Fourier integrals in practice}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---
@@ -226,7 +226,7 @@ recover_f <- function(resol){
                      resolution = resol)
     ## Return in dataframe format
     out %>%
-        as_data_frame() %>%
+        as_tibble() %>%
         transmute(
             x = w,
             values = Re(values),
@@ -237,7 +237,7 @@ recover_f <- function(resol){
 vals <- map_df(resolutions, recover_f)
 
 ## True values
-true <- data_frame(x = seq(min(vals$x), max(vals$x), length = 150),
+true <- tibble(x = seq(min(vals$x), max(vals$x), length = 150),
                    values = dens(x))
 
 vals %>%
@@ -270,7 +270,7 @@ approximate_CF <- function (resol) {
     out <- fourierin(f = myfnc, -0, 8, -5, 5, 1, 1, resol)
     
     out %>%
-        as_data_frame() %>%
+        as_tibble() %>%
         transmute(t = w,
                   real = Re(values),
                   imaginary = Im(values),
@@ -284,7 +284,7 @@ CF <- map_df(resolution, approximate_CF)
 
 ## Evaluate true values of characteristic function
 true_cf <- function(t, shape, rate) (1 - 1i*t/rate)^-shape
-true <- data_frame(t = seq(min(CF$t), max(CF$t), length = 150),
+true <- tibble(t = seq(min(CF$t), max(CF$t), length = 150),
                    values = true_cf(t, shape, rate),
                    real = Re(values),
                    imaginary = Im(values),
@@ -389,5 +389,3 @@ dat %>%
     scale_fill_distiller(palette = "Spectral")
 
 ```
-
-
